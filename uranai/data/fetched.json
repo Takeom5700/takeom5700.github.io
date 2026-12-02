@@ -1,10 +1,32 @@
 {
-  "fetched_at": "2026-12-01",
+  "fetched_at": "2026-12-03",
   "notes": [
-    "XsLvWi1Xerc: 解析できず",
-    "Uw_bwVqMe4Y: 解析できず",
-    "yK9ohDeG7LQ: 解析できず",
-    "しいたけ: 解析できず"
+    "yuEYGeqCXM0: 解析できず",
+    "JyVZsHzmsLw: 解析できず",
+    "XsLvWi1Xerc: 解析できず"
   ],
-  "items": []
+  "items": [
+    {
+      "source": "しいたけ",
+      "scope": "週間",
+      "target": "牡牛座",
+      "kind": "color",
+      "value": "ハッピーな気分を倍増させるパワーアップカラーはシルバーです。気分を落ち着かせたいときにはクールダウンカラーのネイビーをプラスしてみましょう。",
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-06",
+      "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-11-30/taurus/",
+      "label": "しいたけ 牡牛座（週間・11/30-12/6）ラッキーカラー🎨"
+    },
+    {
+      "source": "しいたけ",
+      "scope": "週間",
+      "target": "牡牛座",
+      "kind": "theme",
+      "value": "今週はスリープモードを駆使して消費電力を抑え体力を回復させつつ、サボる時と集中する時のモードをこまめに切り替えて要点を押さえた行動をしていく時期です。",
+      "period_start": "2026-11-30",
+      "period_end": "2026-12-06",
+      "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-11-30/taurus/",
+      "label": "しいたけ 牡牛座（週間・11/30-12/6）運気テーマ🌅"
+    }
+  ]
 }
