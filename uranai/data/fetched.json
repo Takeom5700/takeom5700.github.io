@@ -1,123 +1,27 @@
 {
-  "fetched_at": "2026-12-05",
-  "notes": [],
+  "fetched_at": "2026-12-06",
+  "notes": [
+    "jHF0Y3r-6Xc: 解析できず",
+    "しいたけ: 解析できず"
+  ],
   "items": [
     {
       "source": "Loveちゃん",
       "scope": "12星座",
-      "target": "五黄土星",
-      "kind": "theme",
-      "value": "五黄土星の運勢",
-      "period_start": "2026-12-03",
-      "period_end": "2026-12-05",
-      "url": "https://www.youtube.com/watch?v=yuEYGeqCXM0",
-      "label": "Loveちゃん 五黄土星（12星座・12/3-5）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "五黄土星",
-      "kind": "food",
-      "value": "親子丼です。",
-      "period_start": "2026-12-05",
-      "period_end": "2026-12-05",
-      "url": "https://www.youtube.com/watch?v=qqEpIsl_lFQ",
-      "label": "Loveちゃん 五黄土星（12星座・12/5）ラッキーフード🍜"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "五黄土星",
-      "kind": "theme",
-      "value": "納豆すべからしと、思うようなことが思っちゃったりおてあげですと、思うことがあるのかもしれません。でもそっからがみせどころ。でまかせかも知れない、はったりかも知れない。なんと言って交渉したり、あることないこと言っちゃうかもしれないけどもうまくそうなのと思わせることができて、その場をうまく回避できたりしそうです。",
-      "period_start": "2026-12-05",
-      "period_end": "2026-12-05",
-      "url": "https://www.youtube.com/watch?v=qqEpIsl_lFQ",
-      "label": "Loveちゃん 五黄土星（12星座・12/5）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
       "target": "全体",
-      "kind": "theme",
-      "value": "12月3日から5日の運勢。牡羊座、牡牛座、双子座、蟹座、獅子座、乙女座、天秤座、蠍座、射手座、山羊座、水瓶座、魚座の12星座別。",
-      "period_start": "2026-12-03",
-      "period_end": "2026-12-05",
-      "url": "https://www.youtube.com/watch?v=yuEYGeqCXM0",
-      "label": "Loveちゃん 全体（12星座・12/3-5）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "全体",
-      "kind": "theme",
-      "value": "12月5日、6日、7日の12星座別の運勢です。12月5日、6日、7日の期間は交通機関の遅れや事故などに注意の時だったりします。予定がいっぱい入ってる方とか、渋滞に巻き込まれたりとか、高速道路とかで隣の渋滞抜けたらうわ、大きな事故があったみたいなのを目撃しちゃったりとかするかもしれません。",
+      "kind": "caution",
+      "value": "12月5日から7日の期間は、交通機関の遅れや交通事故などに注意が必要です。車の運転時などはいつも以上に慎重になり、ながら運転や焦った行動を避けるよう心がけましょう。",
       "period_start": "2026-12-05",
       "period_end": "2026-12-05",
       "url": "https://www.youtube.com/watch?v=qqEpIsl_lFQ",
-      "label": "Loveちゃん 全体（12星座・12/5）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "寅年",
-      "kind": "theme",
-      "value": "寅年の運勢",
-      "period_start": "2026-12-03",
-      "period_end": "2026-12-05",
-      "url": "https://www.youtube.com/watch?v=yuEYGeqCXM0",
-      "label": "Loveちゃん 寅年（12星座・12/3-5）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "寅年",
-      "kind": "food",
-      "value": "サンドイッチです。",
-      "period_start": "2026-12-05",
-      "period_end": "2026-12-05",
-      "url": "https://www.youtube.com/watch?v=qqEpIsl_lFQ",
-      "label": "Loveちゃん 寅年（12星座・12/5）ラッキーフード🍜"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "寅年",
-      "kind": "theme",
-      "value": "健康面注意の時です。部屋の気温や外の気温など、温度差などに色々気をつけなければいけない時期だったりします。体大事にしなきゃいけない時、風邪引かないように気をつけましょう。大事な時に声が出ないとか、咳がいっぱいひどくてうまく喋れないとか、そういうことにならないように気をつけましょう。",
-      "period_start": "2026-12-05",
-      "period_end": "2026-12-05",
-      "url": "https://www.youtube.com/watch?v=qqEpIsl_lFQ",
-      "label": "Loveちゃん 寅年（12星座・12/5）運気テーマ🌅"
+      "label": "Loveちゃん 全体（12星座・12/5）注意⚠"
     },
     {
       "source": "Loveちゃん",
       "scope": "12星座",
       "target": "牡牛座",
       "kind": "food",
-      "value": "ペペロンチーノ",
-      "period_start": "2026-12-03",
-      "period_end": "2026-12-05",
-      "url": "https://www.youtube.com/watch?v=yuEYGeqCXM0",
-      "label": "Loveちゃん 牡牛座（12星座・12/3-5）ラッキーフード🍜"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "牡牛座",
-      "kind": "theme",
-      "value": "悩みが解決していく時です。もしかしたら新たな悩みを作ってしまうというか、1個の悩みを解決させて、その次にまた新しい悩みをととにかく暇を作りたいというかすべき時です。",
-      "period_start": "2026-12-03",
-      "period_end": "2026-12-05",
-      "url": "https://www.youtube.com/watch?v=yuEYGeqCXM0",
-      "label": "Loveちゃん 牡牛座（12星座・12/3-5）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "牡牛座",
-      "kind": "food",
-      "value": "磯辺焼きです。",
+      "value": "牡牛座のラッキーフードは磯辺焼きです。この時期は人との距離感がテーマとなり、愛想良く接することで良い出会いやパートナー運に恵まれます。おしゃれをして外出するのにも適した時です。",
       "period_start": "2026-12-05",
       "period_end": "2026-12-05",
       "url": "https://www.youtube.com/watch?v=qqEpIsl_lFQ",
@@ -125,14 +29,47 @@
     },
     {
       "source": "Loveちゃん",
-      "scope": "12星座",
+      "scope": "十二支",
+      "target": "五黄土星",
+      "kind": "caution",
+      "value": "五黄土星の方のラッキーカラーはゴールドです。",
+      "period_start": "2026-12-06",
+      "period_end": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=KsapspzUCIo",
+      "label": "Loveちゃん 五黄土星（十二支・12/6）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "全体",
+      "kind": "caution",
+      "value": "12月6日、7日、8日の運勢です。全体としては、この時期は運気の切り替わりの時で、大きな事件、事故や、災害など、運気が変わるようなサインで驚かせられるような行動をとるかもしれません。また、天候が荒れることなどにも注意が必要です。色んな不信者などにも気をつけて見てください。",
+      "period_start": "2026-12-06",
+      "period_end": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=KsapspzUCIo",
+      "label": "Loveちゃん 全体（十二支・12/6）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "寅年",
+      "kind": "caution",
+      "value": "寅年の方のラッキーカラーは白です。",
+      "period_start": "2026-12-06",
+      "period_end": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=KsapspzUCIo",
+      "label": "Loveちゃん 寅年（十二支・12/6）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
       "target": "牡牛座",
-      "kind": "theme",
-      "value": "人との距離感がテーマの時です。この人たちと仲良くしたほうがいいんだろうなと思ったり、逆にこの人たちとは距離を置きたいなと思ったり、少し打算的に考えたほうがいい時かもしれません。ただ、敵を作らないほうがいいので、空気のような存在になれると一番いいかもしれません。",
-      "period_start": "2026-12-05",
-      "period_end": "2026-12-05",
-      "url": "https://www.youtube.com/watch?v=qqEpIsl_lFQ",
-      "label": "Loveちゃん 牡牛座（12星座・12/5）運気テーマ🌅"
+      "kind": "caution",
+      "value": "牡牛座の方のラッキーカラーはグリーンです。",
+      "period_start": "2026-12-06",
+      "period_end": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=KsapspzUCIo",
+      "label": "Loveちゃん 牡牛座（十二支・12/6）注意⚠"
     },
     {
       "source": "Loveちゃん",
