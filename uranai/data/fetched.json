@@ -1,31 +1,7 @@
 {
-  "fetched_at": "2026-12-08",
-  "notes": [
-    "N0I6ktJNqFE: 解析できず"
-  ],
+  "fetched_at": "2026-12-09",
+  "notes": [],
   "items": [
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "全体",
-      "kind": "caution",
-      "value": "運勢が大きく切り替わるタイミングです。大きな事件や事故、急な天候の荒れ、自然災害などが起こりやすいため、気を引き締めて注意して過ごしましょう。",
-      "period_start": "2026-12-06",
-      "period_end": "2026-12-08",
-      "url": "https://www.youtube.com/watch?v=KsapspzUCIo",
-      "label": "Loveちゃん 全体（十二支・12/6-8）注意⚠"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "寅年",
-      "kind": "theme",
-      "value": "肩の荷が下りてリラックスできる時期です。体のメンテナンスや美容に力を入れると吉。金運が高まり自分磨きへの投資や臨時収入に期待できます。ラッキーカラーは黄色です。",
-      "period_start": "2026-12-06",
-      "period_end": "2026-12-08",
-      "url": "https://www.youtube.com/watch?v=KsapspzUCIo",
-      "label": "Loveちゃん 寅年（十二支・12/6-8）運気テーマ🌅"
-    },
     {
       "source": "Loveちゃん",
       "scope": "12星座",
@@ -93,11 +69,99 @@
       "label": "Loveちゃん 牡牛座（12星座・12/7-9）運気テーマ🌅"
     },
     {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "全体",
+      "kind": "caution",
+      "value": "身勝手で気まぐれな言動や冷たい態度を取らないこと。また、相手の不手際を厳しく責めたり、プライドを傷つけるような言動を控えるよう心掛けることが大切。",
+      "period_start": "2026-12-08",
+      "period_end": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=N0I6ktJNqFE",
+      "label": "Loveちゃん 全体（12星座・12/8-10）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "牡牛座",
+      "kind": "food",
+      "value": "モンブラン",
+      "period_start": "2026-12-08",
+      "period_end": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=N0I6ktJNqFE",
+      "label": "Loveちゃん 牡牛座（12星座・12/8-10）ラッキーフード🍜"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "牡牛座",
+      "kind": "theme",
+      "value": "将来に備えて準備を色々としっかりしておくことが大事な時。こうなりたい、こうしたいということをもう一度考え直したり意識したりして、そこにちゃんと向かっているか自分自身と向き合う大切。",
+      "period_start": "2026-12-08",
+      "period_end": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=N0I6ktJNqFE",
+      "label": "Loveちゃん 牡牛座（12星座・12/8-10）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "五黄土星",
+      "kind": "color",
+      "value": "黒です。",
+      "period_start": "2026-12-09",
+      "period_end": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=RGrGaIpRjg8",
+      "label": "Loveちゃん 五黄土星（十二支・12/9-11）ラッキーカラー🎨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "全体",
+      "kind": "caution",
+      "value": "12月9日から11日の期間は、体調を崩したり、イライラしたり、人間関係のトラブルなどに注意が必要です。",
+      "period_start": "2026-12-09",
+      "period_end": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=RGrGaIpRjg8",
+      "label": "Loveちゃん 全体（十二支・12/9-11）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "全体",
+      "kind": "theme",
+      "value": "12月9日から11日までの運勢です。12月9日の午前9時52分は新月となり、新しい流れに入るタイミングです。",
+      "period_start": "2026-12-09",
+      "period_end": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=RGrGaIpRjg8",
+      "label": "Loveちゃん 全体（十二支・12/9-11）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "寅年",
+      "kind": "color",
+      "value": "グレーです。",
+      "period_start": "2026-12-09",
+      "period_end": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=RGrGaIpRjg8",
+      "label": "Loveちゃん 寅年（十二支・12/9-11）ラッキーカラー🎨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "牡牛座",
+      "kind": "color",
+      "value": "白です。",
+      "period_start": "2026-12-09",
+      "period_end": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=RGrGaIpRjg8",
+      "label": "Loveちゃん 牡牛座（十二支・12/9-11）ラッキーカラー🎨"
+    },
+    {
       "source": "しいたけ",
       "scope": "週間",
       "target": "牡牛座",
       "kind": "color",
-      "value": "気分を落ち着けたいならCOOL DOWNのカラーは水色。このカラーをプラスして今週の運勢をコントロールできる。",
+      "value": "気分を落ち着けたい時に今週の運勢をコントロールするためのカラーとしては、水色が効果的です。",
       "period_start": "2026-12-07",
       "period_end": "2026-12-07",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-07/taurus/",
@@ -108,7 +172,7 @@
       "scope": "週間",
       "target": "牡牛座",
       "kind": "caution",
-      "value": "気持ちが大きくなって割と大きな買い物をしていく動きが出てくる可能性があるため、同居人がいる場合は事前に相談しておいた方が良そう。",
+      "value": "気持ちが大きくなり割と大きな買い物をしていく動きが出てくるかもしれません。同居人がいる場合は、事前に相談しておいた方が良さそうです。",
       "period_start": "2026-12-07",
       "period_end": "2026-12-07",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-07/taurus/",
@@ -119,7 +183,7 @@
       "scope": "週間",
       "target": "牡牛座",
       "kind": "theme",
-      "value": "周囲のシステムが新しいバージョンに切り替わる動きが出そう。人間関係で相手の対応が変わるケースや制度変更に対応する必要も。自身もやり方を変えたくなり、周りと相談し新しいやり方に踏み込むと良そう。",
+      "value": "今週は周囲のシステムが新しいバージョンに切り替わる動きが出そうです。自分自身もやり方を変えたい欲求が出てくる時なので、周りと相談しながら新しいやり方に踏み込んでいくのが良さそうです。",
       "period_start": "2026-12-07",
       "period_end": "2026-12-07",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-07/taurus/",
@@ -130,7 +194,7 @@
       "scope": "週間",
       "target": "牡牛座",
       "kind": "action",
-      "value": "頭が活性化して何かにのめり込む動きが強まりそう。持ち前の研究心でハマるものが出てきたり、大きな買い物をする動きが出るかも。目的を決めずに行ってみたかった場所で散策してみるのもお勧め。",
+      "value": "頭が活性化して何かにのめり込んでいく動きが強くなりそうです。目的を決めずに行ってみたかった場所を散策してみるのもおすすめのアクションです。",
       "period_start": "2026-12-07",
       "period_end": "2026-12-07",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-07/taurus/",
