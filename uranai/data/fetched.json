@@ -1,39 +1,17 @@
 {
-  "fetched_at": "2026-12-10",
+  "fetched_at": "2026-12-11",
   "notes": [],
   "items": [
     {
       "source": "Loveちゃん",
-      "scope": "12星座",
+      "scope": "全体",
       "target": "全体",
       "kind": "caution",
-      "value": "身勝手で気まぐれな言動や冷たい態度を取らないこと。また、相手の不手際を厳しく責めたり、プライドを傷つけるような言動を控えるよう心掛けることが大切。",
-      "period_start": "2026-12-08",
+      "value": "12月10日から12日あたりは、安心安全がテーマです。ちょっと危険な誘いがあったり、危ないことをしたくなっても抑えてください。また、色々なグレーなことも起こりやすいので気をつけましょう。",
+      "period_start": "2026-12-10",
       "period_end": "2026-12-10",
-      "url": "https://www.youtube.com/watch?v=N0I6ktJNqFE",
-      "label": "Loveちゃん 全体（12星座・12/8-10）注意⚠"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "牡牛座",
-      "kind": "food",
-      "value": "モンブラン",
-      "period_start": "2026-12-08",
-      "period_end": "2026-12-10",
-      "url": "https://www.youtube.com/watch?v=N0I6ktJNqFE",
-      "label": "Loveちゃん 牡牛座（12星座・12/8-10）ラッキーフード🍜"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "牡牛座",
-      "kind": "theme",
-      "value": "将来に備えて準備を色々としっかりしておくことが大事な時。こうなりたい、こうしたいということをもう一度考え直したり意識したりして、そこにちゃんと向かっているか自分自身と向き合う大切。",
-      "period_start": "2026-12-08",
-      "period_end": "2026-12-10",
-      "url": "https://www.youtube.com/watch?v=N0I6ktJNqFE",
-      "label": "Loveちゃん 牡牛座（12星座・12/8-10）運気テーマ🌅"
+      "url": "https://www.youtube.com/watch?v=jmi7pFtj-vw",
+      "label": "Loveちゃん 全体（全体・12/10）注意⚠"
     },
     {
       "source": "Loveちゃん",
@@ -106,7 +84,7 @@
       "scope": "12星座",
       "target": "全体",
       "kind": "theme",
-      "value": "12月10日〜12日は、安心安全がテーマになります。少し危険な誘いやドキドキすることがあっても、グレーなことをしないよう注意し、安全第一で過ごすことが大切です。",
+      "value": "安心安全がテーマになる期間です。少し危険な誘いやスリルを感じることに惹かれやすくなりますが、後悔しないよう自分でブレーキをかけて抑えることが大切です。",
       "period_start": "2026-12-10",
       "period_end": "2026-12-12",
       "url": "https://www.youtube.com/watch?v=nQmp6yrvbCk",
@@ -128,55 +106,132 @@
       "scope": "12星座",
       "target": "牡牛座",
       "kind": "food",
-      "value": "餃子がラッキーフードです。12月10日〜12日の期間、伸び伸びできたり自由を感じられる時となります。",
+      "value": "牡牛座の方の運気をサポートしてくれるラッキーフードは「餃子」です。日々の食事に取り入れるのがおすすめです。",
       "period_start": "2026-12-10",
       "period_end": "2026-12-12",
       "url": "https://www.youtube.com/watch?v=nQmp6yrvbCk",
       "label": "Loveちゃん 牡牛座（12星座・12/10-12）ラッキーフード🍜"
     },
     {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "牡牛座",
+      "kind": "caution",
+      "value": "首や腰の疲れに注意が必要な時です。姿勢を良くすることを意識し、ストレートネックやぎっくり腰、坐骨神経痛に気を付けて過ごすことが大切です。",
+      "period_start": "2026-12-10",
+      "period_end": "2026-12-12",
+      "url": "https://www.youtube.com/watch?v=nQmp6yrvbCk",
+      "label": "Loveちゃん 牡牛座（12星座・12/10-12）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "牡牛座",
+      "kind": "theme",
+      "value": "伸び伸びと自由を感じられ、スケジュールに余裕ができる時です。心から大笑いできたり未来が明るく見えてきたり、これまで苦しかった人も巻き返せる追い風が吹きそうです。",
+      "period_start": "2026-12-10",
+      "period_end": "2026-12-12",
+      "url": "https://www.youtube.com/watch?v=nQmp6yrvbCk",
+      "label": "Loveちゃん 牡牛座（12星座・12/10-12）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "五黄土星",
+      "kind": "action",
+      "value": "12月11日から13日の五黄土星の人は、神社に行ったりパワースポットに行ったり、お寺に行ったり、自分の身心を浄化させましょう。また、愚痴っぽい人に注意してください。",
+      "period_start": "2026-12-11",
+      "period_end": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
+      "label": "Loveちゃん 五黄土星（十二支・12/11-13）開運アクション✨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "全体",
+      "kind": "caution",
+      "value": "12月11日から13日は、交通機関の遅れや事故に注意してください。",
+      "period_start": "2026-12-11",
+      "period_end": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
+      "label": "Loveちゃん 全体（十二支・12/11-13）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "全体",
+      "kind": "theme",
+      "value": "12月11日から13日は、目の前のことに楽しんでいくことが大切。プライドが高くなりすぎたり、人間関係のトラブルやお金のトラブルに注意しましょう。",
+      "period_start": "2026-12-11",
+      "period_end": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
+      "label": "Loveちゃん 全体（十二支・12/11-13）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "寅年",
+      "kind": "item",
+      "value": "12月11日から13日の寅年の人は、心が落ち着く時、安心できる時ですが、少し焦った方がいい時かもしれません。現状維持のままでいいやと思ったりせず、自分のポジションを奪われないようにしましょう。ラッキーカラーはグレーです。",
+      "period_start": "2026-12-11",
+      "period_end": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
+      "label": "Loveちゃん 寅年（十二支・12/11-13）ラッキーアイテム💎"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "牡牛座",
+      "kind": "item",
+      "value": "12月11日から13日の牡牛座の人は、少し気嫌がわるかったり、不機嫌な感じだった方もいるかもしれませんが、気分が上がったり、ご機嫌になれたりする時です。ラッキーカラーはゴールドです。",
+      "period_start": "2026-12-11",
+      "period_end": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
+      "label": "Loveちゃん 牡牛座（十二支・12/11-13）ラッキーアイテム💎"
+    },
+    {
       "source": "しいたけ",
       "scope": "週間",
       "target": "牡牛座",
       "kind": "color",
-      "value": "気分を落ち着けたいときにプラスして、今週の運勢をコントロールするためのクールダウンカラーは水色です。",
+      "value": "水色",
       "period_start": "2026-12-07",
-      "period_end": "2026-12-07",
+      "period_end": "2026-12-13",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-07/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/7）ラッキーカラー🎨"
+      "label": "しいたけ 牡牛座（週間・12/7-13）ラッキーカラー🎨"
     },
     {
       "source": "しいたけ",
       "scope": "週間",
       "target": "牡牛座",
       "kind": "caution",
-      "value": "気持ちが大きくなり、大きな買い物をする動きが出てくる可能性があります。同居人がいる場合は、事前に相談しておいた方が良さそうです。",
+      "value": "頭が活性化して何かにのめり込む動きが強くなり、気持ちが大きくなって大きな買い物をする動きが出るかもしれません。同居人がいる場合は事前に相談しておいた方が良さそうです。",
       "period_start": "2026-12-07",
-      "period_end": "2026-12-07",
+      "period_end": "2026-12-13",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-07/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/7）注意⚠"
+      "label": "しいたけ 牡牛座（週間・12/7-13）注意⚠"
     },
     {
       "source": "しいたけ",
       "scope": "週間",
       "target": "牡牛座",
       "kind": "theme",
-      "value": "周囲のシステムや制度が新しく変わっていく動きが出そうな週です。自分自身もやり方を変えたい欲求が出てくるときなので、周りと相談しながら新しいやり方に踏み込んでいくのが良さそうです。",
+      "value": "周囲のシステムが新しいバージョンに切り替わる動きがあり、人間関係や制度などの細かい変化に対して時間を取って対応していく必要が出てきそうです。また、あなた自身も色々なやり方や年末年始の過ごし方を変えたい欲求が出てくる時です。",
       "period_start": "2026-12-07",
-      "period_end": "2026-12-07",
+      "period_end": "2026-12-13",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-07/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/7）運気テーマ🌅"
+      "label": "しいたけ 牡牛座（週間・12/7-13）運気テーマ🌅"
     },
     {
       "source": "しいたけ",
       "scope": "週間",
       "target": "牡牛座",
       "kind": "action",
-      "value": "頭が活性化して持ち前の研究心に火がつき、何かにのめり込んでいく動きが強まりそうです。モノを購入する以外では、目的を決めずに行ってみたかった場所を散策してみるのがおすすめです。",
+      "value": "周りと相談しながら新しいやり方に踏み込んでいくのも良さそうです。また、目的を決めずに行ってみたかった場所で散策をしてみることもお勧めです。",
       "period_start": "2026-12-07",
-      "period_end": "2026-12-07",
+      "period_end": "2026-12-13",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-07/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/7）開運アクション✨"
+      "label": "しいたけ 牡牛座（週間・12/7-13）開運アクション✨"
     }
   ]
 }
