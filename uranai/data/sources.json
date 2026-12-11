@@ -28,7 +28,7 @@
       "cadence": "3日ごと",
       "source": "Loveちゃん",
       "kind": "range",
-      "last_period_end": "2026-12-12",
+      "last_period_end": "2026-12-13",
       "has_chip": true
     },
     {
@@ -54,8 +54,8 @@
       "cadence": "毎週",
       "source": "しいたけ占い",
       "kind": "any",
-      "last_period_end": "2026-12-06",
-      "has_chip": false
+      "last_period_end": "2026-12-13",
+      "has_chip": true
     },
     {
       "key": "yamada",
