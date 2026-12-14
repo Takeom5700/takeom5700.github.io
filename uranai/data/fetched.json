@@ -1,130 +1,7 @@
 {
-  "fetched_at": "2026-12-13",
-  "notes": [
-    "しいたけ: 解析できず"
-  ],
+  "fetched_at": "2026-12-14",
+  "notes": [],
   "items": [
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "五黄土星",
-      "kind": "color",
-      "value": "五黄土星のラッキーカラーは赤です。",
-      "period_start": "2026-12-11",
-      "period_end": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
-      "label": "Loveちゃん 五黄土星（十二支・12/11-13）ラッキーカラー🎨"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "五黄土星",
-      "kind": "theme",
-      "value": "五黄土星の方は、運気が急上昇中です。ここでチャンスを掴めるのか逃してしまうのかの運命の分岐点になるかもしれません。来たチャンスを必ず物にする強い気持ちを持つことが大切です。",
-      "period_start": "2026-12-11",
-      "period_end": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
-      "label": "Loveちゃん 五黄土星（十二支・12/11-13）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "五黄土星",
-      "kind": "action",
-      "value": "12月11日から13日の五黄土星の人は、神社に行ったりパワースポットに行ったり、お寺に行ったり、自分の身心を浄化させましょう。また、愚痴っぽい人に注意してください。",
-      "period_start": "2026-12-11",
-      "period_end": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
-      "label": "Loveちゃん 五黄土星（十二支・12/11-13）開運アクション✨"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "全体",
-      "kind": "caution",
-      "value": "12月11日から13日は、交通機関の遅れや事故に注意してください。",
-      "period_start": "2026-12-11",
-      "period_end": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
-      "label": "Loveちゃん 全体（十二支・12/11-13）注意⚠"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "全体",
-      "kind": "theme",
-      "value": "12月11日、12日、13日の運勢について伝えています。この3日間は目の前のことに楽しんでいくことや、集中して考えることなどが大切であると述べられています。",
-      "period_start": "2026-12-11",
-      "period_end": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
-      "label": "Loveちゃん 全体（十二支・12/11-13）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "寅年",
-      "kind": "item",
-      "value": "12月11日から13日の寅年の人は、心が落ち着く時、安心できる時ですが、少し焦った方がいい時かもしれません。現状維持のままでいいやと思ったりせず、自分のポジションを奪われないようにしましょう。ラッキーカラーはグレーです。",
-      "period_start": "2026-12-11",
-      "period_end": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
-      "label": "Loveちゃん 寅年（十二支・12/11-13）ラッキーアイテム💎"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "寅年",
-      "kind": "color",
-      "value": "寅年のラッキーカラーはグレーです。",
-      "period_start": "2026-12-11",
-      "period_end": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
-      "label": "Loveちゃん 寅年（十二支・12/11-13）ラッキーカラー🎨"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "寅年",
-      "kind": "theme",
-      "value": "寅年の方は心が落ち着くとき、安心できるときだったりしますが、もう少し焦ったほうがいい時期かもしれません。現状維持のままマンネリでいいやと思ったりせずに、自分のポジションを奪われてしまったりするかもしれません。",
-      "period_start": "2026-12-11",
-      "period_end": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
-      "label": "Loveちゃん 寅年（十二支・12/11-13）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "牡牛座",
-      "kind": "item",
-      "value": "12月11日から13日の牡牛座の人は、少し気嫌がわるかったり、不機嫌な感じだった方もいるかもしれませんが、気分が上がったり、ご機嫌になれたりする時です。ラッキーカラーはゴールドです。",
-      "period_start": "2026-12-11",
-      "period_end": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
-      "label": "Loveちゃん 牡牛座（十二支・12/11-13）ラッキーアイテム💎"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "牡牛座",
-      "kind": "color",
-      "value": "牡牛座のラッキーカラーはゴールドです。",
-      "period_start": "2026-12-11",
-      "period_end": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
-      "label": "Loveちゃん 牡牛座（十二支・12/11-13）ラッキーカラー🎨"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "牡牛座",
-      "kind": "theme",
-      "value": "牡牛座の方は少し機嫌が悪かったり、不機嫌な感じだった方もいるかもしれませんが、気分が上がったりご機嫌になれたりする日となりそうです。また、疲れが吹き飛ぶようなことやテンションが上がることが待ち受けている時期です。",
-      "period_start": "2026-12-11",
-      "period_end": "2026-12-13",
-      "url": "https://www.youtube.com/watch?v=NIafkdBi6ss",
-      "label": "Loveちゃん 牡牛座（十二支・12/11-13）運気テーマ🌅"
-    },
     {
       "source": "Loveちゃん",
       "scope": "12星座",
@@ -304,6 +181,50 @@
     {
       "source": "Loveちゃん",
       "scope": "12星座",
+      "target": "五黄土星",
+      "kind": "food",
+      "value": "ピザ",
+      "period_start": "2026-12-13",
+      "period_end": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=Sd57phaPsWU",
+      "label": "Loveちゃん 五黄土星（12星座・12/13-15）ラッキーフード🍜"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "五黄土星",
+      "kind": "caution",
+      "value": "頑固になりすぎたり、他人の意見を無視しないように注意しましょう。柔軟な姿勢を持つことが成功の鍵です。",
+      "period_start": "2026-12-13",
+      "period_end": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=Sd57phaPsWU",
+      "label": "Loveちゃん 五黄土星（12星座・12/13-15）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "五黄土星",
+      "kind": "action",
+      "value": "自分の直感を信じて行動することが大切です。また、周囲の人とのコミュニケーションを深めることで運気がアップします。",
+      "period_start": "2026-12-13",
+      "period_end": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=Sd57phaPsWU",
+      "label": "Loveちゃん 五黄土星（12星座・12/13-15）開運アクション✨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "全体",
+      "kind": "caution",
+      "value": "感情的になりすぎたり、他人の意見を否定したりしないように注意しましょう。冷静になり、柔軟な姿勢を持つことが求められます。",
+      "period_start": "2026-12-13",
+      "period_end": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=Sd57phaPsWU",
+      "label": "Loveちゃん 全体（12星座・12/13-15）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
       "target": "全体",
       "kind": "theme",
       "value": "2026年12月の予報として「海と空にまつわる出来事が世界を揺るがす暗示」が語られており、年末年始のイベントや人間関係について様々な開運のヒントが紹介されています。",
@@ -311,6 +232,17 @@
       "period_end": "2026-12-15",
       "url": "https://www.youtube.com/watch?v=Sd57phaPsWU",
       "label": "Loveちゃん 全体（12星座・12/13-15）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "全体",
+      "kind": "action",
+      "value": "頑固さをなくして、他の人の意見に耳を傾けることが大切です。また、感謝の気持ちを伝えることや、普段いかない場所に行って自分の視野を広げるのも吉です。",
+      "period_start": "2026-12-13",
+      "period_end": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=Sd57phaPsWU",
+      "label": "Loveちゃん 全体（12星座・12/13-15）開運アクション✨"
     },
     {
       "source": "Loveちゃん",
@@ -333,6 +265,28 @@
       "period_end": "2026-12-15",
       "url": "https://www.youtube.com/watch?v=Sd57phaPsWU",
       "label": "Loveちゃん 天秤座（12星座・12/13-15）ラッキーフード🍜"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "寅年",
+      "kind": "caution",
+      "value": "焦りすぎたり、自己中心的になりすぎないように注意が必要です。周囲との調和を意識しましょう。",
+      "period_start": "2026-12-13",
+      "period_end": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=Sd57phaPsWU",
+      "label": "Loveちゃん 寅年（12星座・12/13-15）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "寅年",
+      "kind": "action",
+      "value": "新しいことに挑戦したり、自己表現を大切にすることが吉です。自分の強みを信じて前進しましょう。",
+      "period_start": "2026-12-13",
+      "period_end": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=Sd57phaPsWU",
+      "label": "Loveちゃん 寅年（12星座・12/13-15）開運アクション✨"
     },
     {
       "source": "Loveちゃん",
@@ -372,11 +326,33 @@
       "scope": "12星座",
       "target": "牡牛座",
       "kind": "food",
-      "value": "牡牛座のあなたのラッキーフードは「レモンティー」です。リフレッシュしたい時や喉の調子が気になる時に取り入れるのがおすすめです。",
+      "value": "レモンティー",
       "period_start": "2026-12-13",
       "period_end": "2026-12-15",
       "url": "https://www.youtube.com/watch?v=Sd57phaPsWU",
       "label": "Loveちゃん 牡牛座（12星座・12/13-15）ラッキーフード🍜"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "牡牛座",
+      "kind": "caution",
+      "value": "頑固になりすぎたり、自分の考えを押し付けたりしないように注意しましょう。他人の意見を受け入れる柔軟さが必要です。",
+      "period_start": "2026-12-13",
+      "period_end": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=Sd57phaPsWU",
+      "label": "Loveちゃん 牡牛座（12星座・12/13-15）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "牡牛座",
+      "kind": "action",
+      "value": "自分の意見をしっかり持ちつつも、相手の立場に立って考えることが大切です。また、直感力を高めるために、リラックスする時間を作りましょう。",
+      "period_start": "2026-12-13",
+      "period_end": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=Sd57phaPsWU",
+      "label": "Loveちゃん 牡牛座（12星座・12/13-15）開運アクション✨"
     },
     {
       "source": "Loveちゃん",
@@ -423,48 +399,125 @@
       "label": "Loveちゃん 魚座（12星座・12/13-15）ラッキーフード🍜"
     },
     {
-      "source": "しいたけ",
-      "scope": "週間",
-      "target": "牡牛座",
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "五黄土星",
       "kind": "color",
-      "value": "ハッピーな気分をさらに倍増させるパワーアップカラーは金色です。気分を落ち着けたいなら水色を取り入れるのがお勧めです。",
-      "period_start": "2026-12-07",
-      "period_end": "2026-12-13",
-      "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-07/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/7-13）ラッキーカラー🎨"
+      "value": "五黄土星の方のラッキーカラーは黄色です。",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=kkqxZtz288g",
+      "label": "Loveちゃん 五黄土星（十二支・12/14-16）ラッキーカラー🎨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "五黄土星",
+      "kind": "theme",
+      "value": "五黄土星の方は、もしかしたら直感が1番と思うこともあるかもしれません。金運が高まっています臨時収入などにも期待だったり、お給料アップにも期待だったり、好きなもの買って楽しい時間を過ごすのもいい時でしょう。",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=kkqxZtz288g",
+      "label": "Loveちゃん 五黄土星（十二支・12/14-16）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "五黄土星",
+      "kind": "action",
+      "value": "五黄土星の方は、金運が高まっていますので好きなもの買って楽しい時間を過ごすのもいい時です。",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=kkqxZtz288g",
+      "label": "Loveちゃん 五黄土星（十二支・12/14-16）開運アクション✨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "全体",
+      "kind": "theme",
+      "value": "この12月14日15日16日の運勢なんですけども、まあちょっとここは運勢が大きく流れが変わっていく時です。自分自身個人のレベルでも、こういろいろなんか流れが変わってくるなあと。",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=kkqxZtz288g",
+      "label": "Loveちゃん 全体（十二支・12/14-16）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "寅年",
+      "kind": "color",
+      "value": "寅年の方のラッキーカラーはゴールドです。",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=kkqxZtz288g",
+      "label": "Loveちゃん 寅年（十二支・12/14-16）ラッキーカラー🎨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "寅年",
+      "kind": "caution",
+      "value": "寅年の方は大役を任されたり大抜擢があったりする時かもしれません。私には無理、やりたくないと思うかもしれないけど、来たらそれを迎えることが大事で、逃げないことが重要だと思います。",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=kkqxZtz288g",
+      "label": "Loveちゃん 寅年（十二支・12/14-16）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "寅年",
+      "kind": "theme",
+      "value": "寅年の方は余裕を持って生きることが大事であったり、人を褒めることが大事だったりします。名古屋香にしたり感情的になったりプライドが高くなりすぎないように謙虚に過ごすことが大事な時だと思って見てください。",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=kkqxZtz288g",
+      "label": "Loveちゃん 寅年（十二支・12/14-16）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "寅年",
+      "kind": "action",
+      "value": "寅年の方は人を笑わせようとか、周りの人を元気に行こうと思う気持ちが運気を高めます。自分のためではなく、周りの人のために頑張る、そういう姿勢が運気を引き寄せるでしょう。",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=kkqxZtz288g",
+      "label": "Loveちゃん 寅年（十二支・12/14-16）開運アクション✨"
     },
     {
       "source": "しいたけ",
       "scope": "週間",
       "target": "牡牛座",
-      "kind": "caution",
-      "value": "頭が活性化して何かにのめり込む動きが強くなり、気持ちが大きくなって大きな買い物をする動きが出るかもしれません。同居人がいる場合は事前に相談しておいた方が良さそうです。",
-      "period_start": "2026-12-07",
-      "period_end": "2026-12-13",
-      "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-07/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/7-13）注意⚠"
+      "kind": "color",
+      "value": "気分を落ち着かせ、今週の運勢をコントロールするためのクールダウンカラーは紫です。",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-20",
+      "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-14/taurus/",
+      "label": "しいたけ 牡牛座（週間・12/14-20）ラッキーカラー🎨"
     },
     {
       "source": "しいたけ",
       "scope": "週間",
       "target": "牡牛座",
       "kind": "theme",
-      "value": "頭が活性化して研究心に火がつき、何かにのめり込んでハマっていく動きが強くなります。気持ちが大きくなって大きな買い物をする可能性もあるため、同居人がいる場合は事前に相談すると良さそうです。",
-      "period_start": "2026-12-07",
-      "period_end": "2026-12-13",
-      "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-07/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/7-13）運気テーマ🌅"
+      "value": "やる気は出にくく「早く帰りたい」と感じやすい時期ですが、本気を出すと自分が思っている以上に見事なパフォーマンスを発揮し、活躍していけます。",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-20",
+      "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-14/taurus/",
+      "label": "しいたけ 牡牛座（週間・12/14-20）運気テーマ🌅"
     },
     {
       "source": "しいたけ",
       "scope": "週間",
       "target": "牡牛座",
       "kind": "action",
-      "value": "周りと相談しながら新しいやり方に踏み込んでいくのも良さそうです。また、目的を決めずに行ってみたかった場所で散策をしてみることもお勧めです。",
-      "period_start": "2026-12-07",
-      "period_end": "2026-12-13",
-      "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-07/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/7-13）開運アクション✨"
+      "value": "色々なことを忘れて楽しむ時間を作り、自分なりの忘年会をやってみましょう。また、実行しようとしているプランについて周囲の意見を聞くのもおすすめです。",
+      "period_start": "2026-12-14",
+      "period_end": "2026-12-20",
+      "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-14/taurus/",
+      "label": "しいたけ 牡牛座（週間・12/14-20）開運アクション✨"
     }
   ]
 }
