@@ -1,172 +1,10 @@
 {
-  "fetched_at": "2026-12-14",
-  "notes": [],
+  "fetched_at": "2026-12-15",
+  "notes": [
+    "6ZpGu3UqEBc: 解析できず",
+    "kkqxZtz288g: 解析できず"
+  ],
   "items": [
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "五黄土星",
-      "kind": "food",
-      "value": "カレーライスです。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 五黄土星（12星座・12/12-14）ラッキーフード🍜"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "五黄土星",
-      "kind": "caution",
-      "value": "裏切られたような気持ちになることもあるかもしれませんが、その度に強くなれたり、もっと成長できる時です。また、感情をぶつけてくる人に注意しましょう。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 五黄土星（12星座・12/12-14）注意⚠"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "五黄土星",
-      "kind": "theme",
-      "value": "新しいステージへ進む時です。または、大きな決断をする時でもあります。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 五黄土星（12星座・12/12-14）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "五黄土星",
-      "kind": "action",
-      "value": "新しい自分に生まれ変わる時です。新しい環境に身を置いたり、断捨離をしたりするのにもいい時です。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 五黄土星（12星座・12/12-14）開運アクション✨"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "全体",
-      "kind": "caution",
-      "value": "火と水のトラブルに注意しましょう。また、体調管理にも気をつけましょう。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 全体（12星座・12/12-14）注意⚠"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "全体",
-      "kind": "theme",
-      "value": "新しい変化があったり、気持ちを切り替えられる時です。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 全体（12星座・12/12-14）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "全体",
-      "kind": "action",
-      "value": "お墓参りやスパ施設に行ったりするのに良い時です。また、睡眠をしっかりとることも大切です。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 全体（12星座・12/12-14）開運アクション✨"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "寅年",
-      "kind": "food",
-      "value": "梅干しです。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 寅年（12星座・12/12-14）ラッキーフード🍜"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "寅年",
-      "kind": "caution",
-      "value": "色々抱えすぎていっぱいいっぱいになっている時です。そのため、一旦色々なことを忘れて、頭を解放させることが大事な時です。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 寅年（12星座・12/12-14）注意⚠"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "寅年",
-      "kind": "theme",
-      "value": "何かつらい思いをして、もっと成長できる時です。または、友達や仕事運が高まっています。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 寅年（12星座・12/12-14）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "寅年",
-      "kind": "action",
-      "value": "家族孝行をしたり、お墓参りに行くのが良い時です。また、パワーをチャージするために神社やご朱印をもらったりするのにも良い時でしょう。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 寅年（12星座・12/12-14）開運アクション✨"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "牡牛座",
-      "kind": "food",
-      "value": "ミルクレープです。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 牡牛座（12星座・12/12-14）ラッキーフード🍜"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "牡牛座",
-      "kind": "caution",
-      "value": "今まで色んなプレッシャーを感じて色々なことを考えすぎていたので、陰の気が強くなってしまう時です。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 牡牛座（12星座・12/12-14）注意⚠"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "牡牛座",
-      "kind": "theme",
-      "value": "自分の存在感を消したくなったり、ホッとしたりする時です。また、今まで色々考えて疲れていたことを忘れて、ゆっくり過ごせます。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 牡牛座（12星座・12/12-14）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "牡牛座",
-      "kind": "action",
-      "value": "少し遠くにでかけたり、普段と違う環境に顔を出すと運気が上がります。また、心や精神を強く、リラックスさせることが大切な時です。",
-      "period_start": "2026-12-12",
-      "period_end": "2026-12-14",
-      "url": "https://www.youtube.com/watch?v=fBzGtXD2Vgc",
-      "label": "Loveちゃん 牡牛座（12星座・12/12-14）開運アクション✨"
-    },
     {
       "source": "Loveちゃん",
       "scope": "12星座",
@@ -487,6 +325,50 @@
       "label": "Loveちゃん 寅年（十二支・12/14-16）開運アクション✨"
     },
     {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "五黄土星",
+      "kind": "theme",
+      "value": "研究の成果とかが、こう大事だったり、まあ出る時かもしれません。今まで研究されてきたこと、なんか今までいいと思われてたことが覆っていくこと。",
+      "period_start": "2026-12-15",
+      "period_end": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=uLBoZSGg3FY",
+      "label": "Loveちゃん 五黄土星（12星座・12/15-17）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "寅年",
+      "kind": "theme",
+      "value": "新しい展開が待ち受けているときです。え、想像を超えてきた、また面白いことが起こりそうと思えたり、冒険したくなる自分がでてきそうです。",
+      "period_start": "2026-12-15",
+      "period_end": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=uLBoZSGg3FY",
+      "label": "Loveちゃん 寅年（12星座・12/15-17）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "牡牛座",
+      "kind": "food",
+      "value": "エリングギです。",
+      "period_start": "2026-12-15",
+      "period_end": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=uLBoZSGg3FY",
+      "label": "Loveちゃん 牡牛座（12星座・12/15-17）ラッキーフード🍜"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "牡牛座",
+      "kind": "theme",
+      "value": "変化球が大事と言い換えるか、その角度できたかと思わせることが大切。少しエソマカリ感というか変わっている感、個性をみせるのが大事。",
+      "period_start": "2026-12-15",
+      "period_end": "2026-12-17",
+      "url": "https://www.youtube.com/watch?v=uLBoZSGg3FY",
+      "label": "Loveちゃん 牡牛座（12星座・12/15-17）運気テーマ🌅"
+    },
+    {
       "source": "しいたけ",
       "scope": "週間",
       "target": "牡牛座",
@@ -502,7 +384,7 @@
       "scope": "週間",
       "target": "牡牛座",
       "kind": "theme",
-      "value": "やる気は出にくく「早く帰りたい」と感じやすい時期ですが、本気を出すと自分が思っている以上に見事なパフォーマンスを発揮し、活躍していけます。",
+      "value": "今週は疲れが出やすいものの、「やる気はないけど、一瞬だけ本気を出したらできてしまった」というような感覚で、自分が思っている以上の見事なパフォーマンスを発揮して活躍していける時期となります。",
       "period_start": "2026-12-14",
       "period_end": "2026-12-20",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-14/taurus/",
@@ -513,7 +395,7 @@
       "scope": "週間",
       "target": "牡牛座",
       "kind": "action",
-      "value": "色々なことを忘れて楽しむ時間を作り、自分なりの忘年会をやってみましょう。また、実行しようとしているプランについて周囲の意見を聞くのもおすすめです。",
+      "value": "色々あったことを引きずらずに生々しい毎日から離れて楽しむために、自分なりの忘年会など「色々なことを忘れて、楽しむ時間」を持つようにしてみてください。人間関係では、実行しようとしているプランについて他の人の意見を聞くのも良さそうです。",
       "period_start": "2026-12-14",
       "period_end": "2026-12-20",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-14/taurus/",
