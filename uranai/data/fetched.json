@@ -1,10 +1,108 @@
 {
-  "fetched_at": "2026-12-22",
+  "fetched_at": "2026-12-23",
   "notes": [
-    "y6S5Zsk0pSM: 解析できず",
     "しいたけ: 解析できず"
   ],
   "items": [
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "五黄土星",
+      "kind": "theme",
+      "value": "五黄土星の方は、これまでの努力が実を結び始めたり、新しいスタートを切るタイミングです。また、思わぬ臨時収入があったり、過去の経験が活かされたりする一方で、人間関係や健康面での注意点も示されています。",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
+      "label": "Loveちゃん 五黄土星（十二支・12/23-25）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "五黄土星",
+      "kind": "action",
+      "value": "五黄土星の方は、自分のペースを乱さず、誠実に人と向き合うことが大切です。また、これまでの経験を振り返り、新たな挑戦に向かって一歩を踏み出すことも推奨されています。",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
+      "label": "Loveちゃん 五黄土星（十二支・12/23-25）開運アクション✨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "全体",
+      "kind": "theme",
+      "value": "12月23日から25日は星の動きを考慮し、12星座別の運勢を解説する期間です。良い運気の流れを掴むための心構えや、気を付けるべきポイントについて言及しています。",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
+      "label": "Loveちゃん 全体（十二支・12/23-25）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "寅年",
+      "kind": "color",
+      "value": "オレンジ",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
+      "label": "Loveちゃん 寅年（十二支・12/23-25）ラッキーカラー🎨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "寅年",
+      "kind": "theme",
+      "value": "寅年の方は努力が実るときや新しい目標に向かって進んでいく時期です。高すぎる目標より、一歩ずつこなしていく目標が良いとされています。健康面に注意し、物事を柔軟に受け止めることが開運の鍵となります。",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
+      "label": "Loveちゃん 寅年（十二支・12/23-25）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "寅年",
+      "kind": "action",
+      "value": "寅年の方は、焦らず自分のペースを保ちながら、目の前のことに丁寧に取り組むことが大切です。また、心身の休息をしっかり取り、周囲とのコミュニケーションを大切にしましょう。",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
+      "label": "Loveちゃん 寅年（十二支・12/23-25）開運アクション✨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "牡牛座",
+      "kind": "color",
+      "value": "黄色",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
+      "label": "Loveちゃん 牡牛座（十二支・12/23-25）ラッキーカラー🎨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "牡牛座",
+      "kind": "caution",
+      "value": "牡牛座の方は、相手のことを考えて接することが重要ですが、自分の意見を言い過ぎたり、相手に合わせすぎて疲れてしまったりすることに注意が必要です。",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
+      "label": "Loveちゃん 牡牛座（十二支・12/23-25）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "牡牛座",
+      "kind": "action",
+      "value": "牡牛座の方はツッコミ買いがあり、もっとうまくいくのに相手のことがすごく見える時です。相手に合わせたり思っていることを言えなかったり、逆に言い過ぎてうざがられることもあるため、冷静さを持つことが大切です。",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
+      "label": "Loveちゃん 牡牛座（十二支・12/23-25）開運アクション✨"
+    },
     {
       "source": "Loveちゃん",
       "scope": "全体",
