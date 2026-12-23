@@ -1,9 +1,20 @@
 {
-  "fetched_at": "2026-12-23",
+  "fetched_at": "2026-12-24",
   "notes": [
     "しいたけ: 解析できず"
   ],
   "items": [
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "五黄土星",
+      "kind": "color",
+      "value": "五黄土星の方のラッキーカラーは紫色です。",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
+      "label": "Loveちゃん 五黄土星（十二支・12/23-25）ラッキーカラー🎨"
+    },
     {
       "source": "Loveちゃん",
       "scope": "十二支",
@@ -30,8 +41,19 @@
       "source": "Loveちゃん",
       "scope": "十二支",
       "target": "全体",
+      "kind": "caution",
+      "value": "急な出費や人間関係でのすれ違い、誤解が生じやすい時期です。感情的になりすぎず、相手の意見を尊重し、慎重に行動することでトラブルを防ぐことができます。",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
+      "label": "Loveちゃん 全体（十二支・12/23-25）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "全体",
       "kind": "theme",
-      "value": "12月23日から25日は星の動きを考慮し、12星座別の運勢を解説する期間です。良い運気の流れを掴むための心構えや、気を付けるべきポイントについて言及しています。",
+      "value": "12月23日から25日は星の動きを考慮すると、運気が大きく変動するタイミングです。良いことが続くわけではなく、不満やトラブルを感じる瞬間もあるかもしれませんが、状況の変化に柔軟に対応し、冷静に過ごすことが大切です。",
       "period_start": "2026-12-23",
       "period_end": "2026-12-25",
       "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
@@ -40,9 +62,20 @@
     {
       "source": "Loveちゃん",
       "scope": "十二支",
+      "target": "全体",
+      "kind": "action",
+      "value": "自分自身の時間を大切にし、心身をリラックスさせることが運気を高めるポイントです。無理をせず、自分のペースを守りながら、穏やかな気持ちで過ごすことを意識しましょう。",
+      "period_start": "2026-12-23",
+      "period_end": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
+      "label": "Loveちゃん 全体（十二支・12/23-25）開運アクション✨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
       "target": "寅年",
       "kind": "color",
-      "value": "オレンジ",
+      "value": "寅年の方のラッキーカラーはオレンジです。",
       "period_start": "2026-12-23",
       "period_end": "2026-12-25",
       "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
@@ -75,7 +108,7 @@
       "scope": "十二支",
       "target": "牡牛座",
       "kind": "color",
-      "value": "黄色",
+      "value": "牡牛座の方のラッキーカラーはシルバーです。",
       "period_start": "2026-12-23",
       "period_end": "2026-12-25",
       "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
@@ -102,6 +135,28 @@
       "period_end": "2026-12-25",
       "url": "https://www.youtube.com/watch?v=3JSdTFN1tLc",
       "label": "Loveちゃん 牡牛座（十二支・12/23-25）開運アクション✨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "牡牛座",
+      "kind": "food",
+      "value": "お鍋料理です。",
+      "period_start": "2026-12-24",
+      "period_end": "2026-12-26",
+      "url": "https://www.youtube.com/watch?v=OrmiO7rU7Cc",
+      "label": "Loveちゃん 牡牛座（12星座・12/24-26）ラッキーフード🍜"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "牡牛座",
+      "kind": "theme",
+      "value": "コミュニケーションがテーマの時です。雑に人を扱ったり、見下したりしないよう注意しましょう。人間関係の基盤を見直したり、周りに感謝する気持ちを持つと運気が高まります。",
+      "period_start": "2026-12-24",
+      "period_end": "2026-12-26",
+      "url": "https://www.youtube.com/watch?v=OrmiO7rU7Cc",
+      "label": "Loveちゃん 牡牛座（12星座・12/24-26）運気テーマ🌅"
     },
     {
       "source": "Loveちゃん",
