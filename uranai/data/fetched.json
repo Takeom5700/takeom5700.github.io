@@ -1,98 +1,7 @@
 {
-  "fetched_at": "2026-12-27",
-  "notes": [
-    "-jIQYGH9J1E: 解析できず",
-    "しいたけ: 解析できず"
-  ],
+  "fetched_at": "2026-12-28",
+  "notes": [],
   "items": [
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "五黄土星",
-      "kind": "caution",
-      "value": "ネガティブ思考に注意しましょう。物事を深刻に考えすぎたり、不安になりすぎないようにしてください。また、疲れが溜まりやすい時期なので、無理をしないことが大切です。",
-      "period_start": "2026-12-25",
-      "period_end": "2026-12-27",
-      "url": "https://www.youtube.com/watch?v=TujKCP2mgSM",
-      "label": "Loveちゃん 五黄土星（十二支・12/25-27）注意⚠"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "全体",
-      "kind": "item",
-      "value": "クリスマスなど、季節のイベントを楽しんだり、お出かけしたりするのに良い時期です。ただし、体調管理や怪我、事故には十分に注意してください。",
-      "period_start": "2026-12-25",
-      "period_end": "2026-12-27",
-      "url": "https://www.youtube.com/watch?v=TujKCP2mgSM",
-      "label": "Loveちゃん 全体（十二支・12/25-27）ラッキーアイテム💎"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "全体",
-      "kind": "caution",
-      "value": "人間関係において、相手をコントロールしようとすると、痛いしっぺ返しが来るので気をつけましょう。自分自身が変わっていくこと、人に合わせていくことが大切です。",
-      "period_start": "2026-12-25",
-      "period_end": "2026-12-27",
-      "url": "https://www.youtube.com/watch?v=TujKCP2mgSM",
-      "label": "Loveちゃん 全体（十二支・12/25-27）注意⚠"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "全体",
-      "kind": "theme",
-      "value": "12月25日から27日の運勢です。メドシの方は、寂しさを感じたり、現実逃避したくなる時かもしれません。また、完璧主義を求めすぎたり、自己中心的になりすぎないように注意しましょう。",
-      "period_start": "2026-12-25",
-      "period_end": "2026-12-27",
-      "url": "https://www.youtube.com/watch?v=TujKCP2mgSM",
-      "label": "Loveちゃん 全体（十二支・12/25-27）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "寅年",
-      "kind": "color",
-      "value": "ラッキーカラーは茶色です。",
-      "period_start": "2026-12-25",
-      "period_end": "2026-12-27",
-      "url": "https://www.youtube.com/watch?v=TujKCP2mgSM",
-      "label": "Loveちゃん 寅年（十二支・12/25-27）ラッキーカラー🎨"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "寅年",
-      "kind": "theme",
-      "value": "仕事運が高まっている時期です。仕事にやりがいを感じたり、目標に向かって進むことができるでしょう。ただし、焦らずにコツコツと取り組むことが大切です。",
-      "period_start": "2026-12-25",
-      "period_end": "2026-12-27",
-      "url": "https://www.youtube.com/watch?v=TujKCP2mgSM",
-      "label": "Loveちゃん 寅年（十二支・12/25-27）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "牡牛座",
-      "kind": "color",
-      "value": "ラッキーカラーはオレンジです。",
-      "period_start": "2026-12-25",
-      "period_end": "2026-12-27",
-      "url": "https://www.youtube.com/watch?v=TujKCP2mgSM",
-      "label": "Loveちゃん 牡牛座（十二支・12/25-27）ラッキーカラー🎨"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "十二支",
-      "target": "牡牛座",
-      "kind": "theme",
-      "value": "自分の意見が通ったり、注目されたりする時期です。何かを始めるのに良いタイミングですが、自分の意見を押し付けすぎないように注意してください。",
-      "period_start": "2026-12-25",
-      "period_end": "2026-12-27",
-      "url": "https://www.youtube.com/watch?v=TujKCP2mgSM",
-      "label": "Loveちゃん 牡牛座（十二支・12/25-27）運気テーマ🌅"
-    },
     {
       "source": "Loveちゃん",
       "scope": "12星座",
@@ -161,6 +70,17 @@
     },
     {
       "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "五黄土星",
+      "kind": "theme",
+      "value": "運気が上昇しており、とても高まっています。何が良いことが起こるかもしれない反面、熱を出しやすい時期でもあるので、体の不調やプレッシャーに注意しましょう。",
+      "period_start": "2026-12-28",
+      "period_end": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=oafHRrcXDhk",
+      "label": "Loveちゃん 五黄土星（12星座・12/28-30）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
       "scope": "全体",
       "target": "五黄土星",
       "kind": "theme",
@@ -169,6 +89,39 @@
       "period_end": "2026-12-30",
       "url": "https://www.youtube.com/watch?v=HhM8blm-bxc",
       "label": "Loveちゃん 五黄土星（全体・12/30）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "全体",
+      "kind": "caution",
+      "value": "年末年始は怪我、事故、病気に十分に注意しましょう。自分の免疫力を高めて、体調やコンディションを整えることが大切です。",
+      "period_start": "2026-12-28",
+      "period_end": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=oafHRrcXDhk",
+      "label": "Loveちゃん 全体（12星座・12/28-30）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "寅年",
+      "kind": "caution",
+      "value": "うっかりミスをしたり、思わぬ失敗をしてしまったりすることがあるかもしれません。慎重に行動し、飲み物や食べ物をこぼすなどのハプニングにも気をつけましょう。",
+      "period_start": "2026-12-28",
+      "period_end": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=oafHRrcXDhk",
+      "label": "Loveちゃん 寅年（12星座・12/28-30）注意⚠"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "牡牛座",
+      "kind": "food",
+      "value": "ペペロンチーノです。",
+      "period_start": "2026-12-28",
+      "period_end": "2026-12-30",
+      "url": "https://www.youtube.com/watch?v=oafHRrcXDhk",
+      "label": "Loveちゃん 牡牛座（12星座・12/28-30）ラッキーフード🍜"
     },
     {
       "source": "Loveちゃん",
@@ -186,55 +139,44 @@
       "scope": "週間",
       "target": "牡牛座",
       "kind": "color",
-      "value": "気分を落ち着けたい時に今週の運勢をコントロールするCOOL DOWNカラーはターコイズです。",
+      "value": "ハッピーな気分をさらに倍増させるPOWER UPのカラーは金色です。また、気分を落ち着けたい時に効果的なCOOL DOWNのカラーはターコイズとなっています。",
       "period_start": "2026-12-21",
-      "period_end": "2026-12-27",
+      "period_end": "2026-12-21",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-21/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/21-27）ラッキーカラー🎨"
+      "label": "しいたけ 牡牛座（週間・12/21）ラッキーカラー🎨"
     },
     {
       "source": "しいたけ",
       "scope": "週間",
       "target": "牡牛座",
       "kind": "food",
-      "value": "お正月が過ぎた後に食べる七草粥のようなものを先行してオリジナルで作って食べ、消化に良い食べ物で胃を休ませる日を持つと、これまでの疲れが洗い流されていきます。",
+      "value": "疲れが出てくる時期のため、七草粥のようなものを先行してオリジナルで作って食べることが推奨されています。消化に良い食べ物で胃を休ませることで、これまでの疲れを洗い流す感覚が得られます。",
       "period_start": "2026-12-21",
-      "period_end": "2026-12-27",
+      "period_end": "2026-12-21",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-21/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/21-27）ラッキーフード🍜"
-    },
-    {
-      "source": "しいたけ",
-      "scope": "週間",
-      "target": "牡牛座",
-      "kind": "caution",
-      "value": "一年分の疲れが出てくるタイミングなので、消化に良い食べ物を食べて胃を休ませたり、綺麗なものや美しいものを見て心を温かくしたりしていきましょう。",
-      "period_start": "2026-12-21",
-      "period_end": "2026-12-27",
-      "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-21/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/21-27）注意⚠"
+      "label": "しいたけ 牡牛座（週間・12/21）ラッキーフード🍜"
     },
     {
       "source": "しいたけ",
       "scope": "週間",
       "target": "牡牛座",
       "kind": "theme",
-      "value": "今週は仕事や生活は二の次にして、いかに楽しい催しや特別なパーティーの日を作るかに集中していく時です。大人の心を持ちながら童心にも返り、特別な時間を楽しみましょう。",
+      "value": "今週は仕事や生活を二の次にして、楽しい催しや特別なパーティーの日を作ることに集中する時です。少年少女のようなキラキラとした瞳で童心に返り、大切な神聖な時間を全力で楽しんでください。",
       "period_start": "2026-12-21",
-      "period_end": "2026-12-27",
+      "period_end": "2026-12-21",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-21/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/21-27）運気テーマ🌅"
+      "label": "しいたけ 牡牛座（週間・12/21）運気テーマ🌅"
     },
     {
       "source": "しいたけ",
       "scope": "週間",
       "target": "牡牛座",
       "kind": "action",
-      "value": "一年分の疲れや生理的に受けつけない出来事を洗い流すために、なるべく綺麗なものや美しいものを見て、心を温かくしていってください。",
+      "value": "生理的に受けつけない出来事や肉体的な疲れを洗い流すために、なるべく綺麗なものや美しいものを見て、心を温かくしていきましょう。",
       "period_start": "2026-12-21",
-      "period_end": "2026-12-27",
+      "period_end": "2026-12-21",
       "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-21/taurus/",
-      "label": "しいたけ 牡牛座（週間・12/21-27）開運アクション✨"
+      "label": "しいたけ 牡牛座（週間・12/21）開運アクション✨"
     }
   ]
 }
