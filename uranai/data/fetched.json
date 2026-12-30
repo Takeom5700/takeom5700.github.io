@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-29",
+  "fetched_at": "2026-12-30",
   "notes": [
-    "wTnFpzOc57k: 解析できず",
+    "O--C6Nh4VT4: 解析できず",
     "しいたけ: 解析できず"
   ],
   "items": [
@@ -114,6 +114,39 @@
       "period_end": "2026-12-31",
       "url": "https://www.youtube.com/watch?v=IEeTRgp7gfQ",
       "label": "Loveちゃん 牡牛座（十二支・12/29-31）ラッキーカラー🎨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "五黄土星",
+      "kind": "food",
+      "value": "五黄土星のラッキーフードはメンマです。",
+      "period_start": "2026-12-30",
+      "period_end": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=Cm2PqlZxScg",
+      "label": "Loveちゃん 五黄土星（12星座・12/30-1/1）ラッキーフード🍜"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "全体",
+      "kind": "theme",
+      "value": "12月30日、31日、1月1日の運勢です。この時期は重大発表をする方がいたりサプライズ発表があったり色々あるかもしれません。推しがいる方は推しからの発表で嬉しい思いをする方もいれば悲しくなる発表もあるかもしれません。おめでたい話とかだといいんですけどね。",
+      "period_start": "2026-12-30",
+      "period_end": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=Cm2PqlZxScg",
+      "label": "Loveちゃん 全体（12星座・12/30-1/1）運気テーマ🌅"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "12星座",
+      "target": "牡牛座",
+      "kind": "food",
+      "value": "牡牛座のラッキーフードは餃子です。無駄なことなんてないと思って頑張れる時だったり、完璧に物事をこなせたり任務を遂行できる時だったりします。自分のなかで決めたルールは絶対に守るぞという新年というか、思いの強さを発揮したりしそうです。",
+      "period_start": "2026-12-30",
+      "period_end": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=Cm2PqlZxScg",
+      "label": "Loveちゃん 牡牛座（12星座・12/30-1/1）ラッキーフード🍜"
     }
   ]
 }
