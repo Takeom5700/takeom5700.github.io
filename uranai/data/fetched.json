@@ -1,40 +1,7 @@
 {
-  "fetched_at": "2027-01-01",
+  "fetched_at": "2027-01-02",
   "notes": [],
   "items": [
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "五黄土星",
-      "kind": "food",
-      "value": "素直さが大事だったり、気前の良さが大事だったりします。また、なんかあってもいいよいいよ大丈夫、大丈夫とすぐ許してあげることが大事だったりします。",
-      "period_start": "2026-12-30",
-      "period_end": "2027-01-01",
-      "url": "https://www.youtube.com/watch?v=Cm2PqlZxScg",
-      "label": "Loveちゃん 五黄土星（12星座・12/30-1/1）ラッキーフード🍜"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "全体",
-      "kind": "theme",
-      "value": "12月30、31、1月1日の運勢です。このときは、重大発表をする方がいたり、サプライズ発表があったり、色々あるかもしれません。推しがいる方は、推しからの発表で嬉しい思いをする方もいれば、悲しくなる発表もあるかもしれません。",
-      "period_start": "2026-12-30",
-      "period_end": "2027-01-01",
-      "url": "https://www.youtube.com/watch?v=Cm2PqlZxScg",
-      "label": "Loveちゃん 全体（12星座・12/30-1/1）運気テーマ🌅"
-    },
-    {
-      "source": "Loveちゃん",
-      "scope": "12星座",
-      "target": "牡牛座",
-      "kind": "food",
-      "value": "無駄なことなんてないと思って頑張れる時だったり、完璧に物事をこなせたり任務を遂行できる時だったりします。自分の決めたルール、これは絶対に守るぞという新年というか、思いの強さを発揮したりしそうです。",
-      "period_start": "2026-12-30",
-      "period_end": "2027-01-01",
-      "url": "https://www.youtube.com/watch?v=Cm2PqlZxScg",
-      "label": "Loveちゃん 牡牛座（12星座・12/30-1/1）ラッキーフード🍜"
-    },
     {
       "source": "Loveちゃん",
       "scope": "12星座",
@@ -166,6 +133,105 @@
       "period_end": "2027-01-03",
       "url": "https://www.youtube.com/watch?v=rRYV0KdOmtc",
       "label": "Loveちゃん 牡牛座（12星座・1/1-3）開運アクション✨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "五黄土星",
+      "kind": "color",
+      "value": "オレンジです。",
+      "period_start": "2027-01-02",
+      "period_end": "2027-01-04",
+      "url": "https://www.youtube.com/watch?v=tPy16qHPB24",
+      "label": "Loveちゃん 五黄土星（十二支・1/2-4）ラッキーカラー🎨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "五黄土星",
+      "kind": "action",
+      "value": "今年最高の1年にしようと思う気持ちになったり、何か新しいことを始めたくなる時かもしれません。新旧一体頑張ろうと思うこともいたり、自立したり依存しないで、誰かに依存したり頼ったりしないで生きていこうと思う気持ちが出てきそうです。",
+      "period_start": "2027-01-02",
+      "period_end": "2027-01-04",
+      "url": "https://www.youtube.com/watch?v=tPy16qHPB24",
+      "label": "Loveちゃん 五黄土星（十二支・1/2-4）開運アクション✨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "全体",
+      "kind": "action",
+      "value": "しっかりノート、言うことが大事な時だったりするでしょう。面倒なこと、関わりたくないことがあったらはっきりノート、言うことが大事だと思っていてください。",
+      "period_start": "2027-01-02",
+      "period_end": "2027-01-04",
+      "url": "https://www.youtube.com/watch?v=tPy16qHPB24",
+      "label": "Loveちゃん 全体（十二支・1/2-4）開運アクション✨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "寅年",
+      "kind": "color",
+      "value": "黄色です。",
+      "period_start": "2027-01-02",
+      "period_end": "2027-01-04",
+      "url": "https://www.youtube.com/watch?v=tPy16qHPB24",
+      "label": "Loveちゃん 寅年（十二支・1/2-4）ラッキーカラー🎨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "寅年",
+      "kind": "action",
+      "value": "予定が狂いやすかったり、やってしまったと思うことだったり、ちょっと抜けてる時かもしれません。失敗しても、「こういう運気の時だ」と思ったり、ドジなことをしても、「こういう運気の時だ」と思うといいかもしれません。",
+      "period_start": "2027-01-02",
+      "period_end": "2027-01-04",
+      "url": "https://www.youtube.com/watch?v=tPy16qHPB24",
+      "label": "Loveちゃん 寅年（十二支・1/2-4）開運アクション✨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "牡牛座",
+      "kind": "color",
+      "value": "ネイビーです。",
+      "period_start": "2027-01-02",
+      "period_end": "2027-01-04",
+      "url": "https://www.youtube.com/watch?v=tPy16qHPB24",
+      "label": "Loveちゃん 牡牛座（十二支・1/2-4）ラッキーカラー🎨"
+    },
+    {
+      "source": "Loveちゃん",
+      "scope": "十二支",
+      "target": "牡牛座",
+      "kind": "action",
+      "value": "店舗の良さが大事だったり、ちょっと傷つくこととか言われても引きずらないことが大事です。忘れようと思いましょう。打たれ強さを見せることができれば運気が高まります。",
+      "period_start": "2027-01-02",
+      "period_end": "2027-01-04",
+      "url": "https://www.youtube.com/watch?v=tPy16qHPB24",
+      "label": "Loveちゃん 牡牛座（十二支・1/2-4）開運アクション✨"
+    },
+    {
+      "source": "しいたけ",
+      "scope": "週間",
+      "target": "牡牛座",
+      "kind": "color",
+      "value": "ハッピーな気分をさらに倍増させるPOWER UPの色は「オレンジ」、気分を落ち着けたいときのCOOL DOWNの色は「森の色」です。",
+      "period_start": "2026-12-28",
+      "period_end": "2026-12-28",
+      "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-28/taurus/",
+      "label": "しいたけ 牡牛座（週間・12/28）ラッキーカラー🎨"
+    },
+    {
+      "source": "しいたけ",
+      "scope": "週間",
+      "target": "牡牛座",
+      "kind": "theme",
+      "value": "「あれもやりたい！これもやりたい！」と興奮状態のまま駆け抜け、展開が変わっていく時間を楽しめる時です。周りからの頼まれ事には気軽に応じつつ、日々改善に取り組んできた自分を誇って素敵な年末年始をお過ごしください。",
+      "period_start": "2026-12-28",
+      "period_end": "2026-12-28",
+      "url": "https://shiitakeuranai.jp/weekly-horoscope/2026-12-28/taurus/",
+      "label": "しいたけ 牡牛座（週間・12/28）運気テーマ🌅"
     },
     {
       "source": "しいたけ",
